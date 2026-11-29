@@ -30,6 +30,9 @@ C언어 표준 라이브러리(string.h)의 핵심 문자열 처리 함수 10종
 C-MyString-Library/
 
 my_string.h    10개 함수 원형 선언 및 중복 포함 방지 헤더 가드(#ifndef)
+
 my_string.c    배열 인덱스 및 포인터 연산 기반 10개 함수 구현부
+
 main.c         표준 <string.h>와 my_string.h의 출력 결과 1:1 비교 검증 코드
+
 README.md      프로젝트 보고서 (선정 이유, 설계, 구현, 결과 분석 및 참고문헌)
